@@ -1,0 +1,305 @@
+    .head-div {
+        background-color: #000000;
+        color: #ffffff;
+        font-size: 11px;
+        width: 100%;
+        overflow: hidden;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    .head-div div {
+        width: 100%;
+        animation: spin 15s linear infinite;
+    }
+
+    @keyframes spin {
+        from {
+            transform: translateX(0);
+        }
+
+        to {
+            transform: translateX(100%);
+        }
+    }
+    .nav-item {
+        margin-left: 20px;
+        font-weight: bold;
+    }
+
+    .card-section {
+        align-items: center;
+       justify-content: space-evenly;
+        display: flex;
+        margin-top: 50px;
+    }
+
+    .card-line {
+       transform: rotate(-90deg);
+        font-size: 60px;
+        font-weight: bold;
+    }
+    .card-section img{
+        border-radius: 5px;
+        outline: 6px solid #000000;
+    }
+    .watch-section {
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 50px;
+    }
+    .carousel-inner{
+        padding-left: 150px;
+    }
+    .overdrive img{
+       border-radius: 20px;
+    width: 38%;
+    height: 468px;
+    margin-top: -468px;
+    margin-left: 500px;
+    }
+    .overdrive {
+        display: flex;
+        justify-content: center;
+    }
+    .banner {
+        display: flex;
+        justify-content: center;
+     align-items: center;
+    }
+    .shopsy {
+        display: flex;
+        justify-content: space-evenly;
+    }
+    /* .shop img {
+        border-radius: 20px;
+    } */
+    .shop-tag {
+        font-size: 30px;
+        font-weight: bold;
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 10px;
+    }
+    .shop-tag:hover {
+        background-color: rgb(14, 91, 162);
+        color: white;
+        cursor: pointer;
+    }
+    .best-sellers {
+        display: flex;
+        justify-content: space-evenly;
+    }
+    .best-sellers div {
+        border-radius: 20px;
+        outline: 2px solid black;
+    }
+    .vid{
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    }
+    .foot-log {
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 50px;
+        background-color: rgba(171, 168, 168, 0.334);
+        height: 100px;
+        align-items: center;
+        font-weight: bold;
+    }
+   body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#111;
+color:white;
+}
+
+.footer{
+background:black;
+padding:60px 80px;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.footer-col{
+width:220px;
+}
+
+.logo{
+width:150px;
+margin-bottom:40px;
+}
+
+.footer-col h3{
+font-size:14px;
+letter-spacing:1px;
+margin-bottom:15px;
+color: white;
+}
+
+.footer-col ul{
+list-style:none;
+padding:0;
+}
+
+.footer-col ul li{
+font-size:14px;
+margin-bottom:10px;
+color:#ccc;
+cursor:pointer;
+}
+
+.footer-col ul li:hover{
+color:white;
+}
+
+.social-icons i{
+margin-right:18px;
+font-size:18px;
+cursor:pointer;
+    color: white;
+}
+
+.social-icons i:hover{
+color:orange;
+}
+
+.app-buttons img{
+width:140px;
+margin-right:10px;
+margin-top:10px;
+}
+
+.help{
+margin-top:20px;
+color: white;
+}
+
+.help span{
+text-decoration:underline;
+}
+
+.footer-bottom{
+border-top:1px solid #ffffff;
+margin-top:40px;
+padding-top:20px;
+font-size:13px;
+color:#ffffff;
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+.watch-section img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+/* media queries */
+@media (max-width: 768px) {
+    .card-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .card-line {
+        transform: rotate(0deg);
+        margin: 50px 0;
+        font-size: 50px;
+    }
+
+    .watch-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .carousel-inner {
+        padding-left: 0;
+    }
+
+    .overdrive img {
+        width: 80%;
+        height: auto;
+        margin-top: 20px;
+        margin-left: 0;
+    }
+}
+@media (max-width: 480px) {
+    .shop-tag {
+        font-size: 24px;
+        padding: 8px;
+    }
+
+    .best-sellers div {
+        width: 100%;
+        margin-bottom: 20px;
+    }       
+    .vid {
+        height: auto;
+    }
+    .vid video {
+        width: 100%;
+        height: auto;
+    }
+}
+/* Second Carousel */
+@media (max-width: 768px) {
+    .carousel-inner {
+        padding: 0 0 0 0;
+        margin: -14px 22px -4px -58px;
+
+    }
+   .carousel-inner .carousel-item img {
+        margin: 0 10px;
+        width: 100%;
+        height: auto;
+   }  .overdrive img {
+        width: 80%;
+        height: auto;
+        margin-top: 20px;
+        margin-left: 0;
+    }
+}
+@media (max-width: 768px) {
+  .banner img {
+        width: 100%;
+       height: 32px;
+    } 
+    .shopsy {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .shop img {
+        width: 100%;
+       height: 359px;
+    }
+    .shop-tag {
+        font-size: 20px;
+        padding: 6px;
+    }
+
+}
+@media (max-width: 768px) {
+.footer-container {
+    flex-direction: column;
+    align-items: center;
+}
+.footer-col {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.social-icons {
+    justify-content: center;
+}
+.app-buttons {
+    justify-content: center;
+}
+}
